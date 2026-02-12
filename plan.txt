@@ -1,0 +1,5 @@
+control reading speed (time between sentence etc?)
+display current sentence
+preprocess text (generic)
+
+

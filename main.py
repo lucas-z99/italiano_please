@@ -32,6 +32,7 @@ def toggle_active():
     status = "ENABLED" if is_active else "DISABLED"
     color = GREEN if is_active else RED
 
+    stop_reading()
     print(f"\n→ Reading is now {color}{status}{RESET}")
 
 
